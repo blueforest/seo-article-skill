@@ -1,0 +1,4 @@
+interface:
+  display_name: "HXD SEO Article Skill"
+  short_description: "SERP-led PCB SEO article workflow"
+  default_prompt: "Use $hxd-seo-article-skill to research a PCB keyword, build an outline, and write an English SEO article for HXD Circuit."
